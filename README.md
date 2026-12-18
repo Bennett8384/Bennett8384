@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hello world, I'm Bennett8384 🙌
 
-<!--
-**Bennett8384/Bennett8384** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer · Hindi & Korean speaker
 
-Here are some ideas to get you started:
+> Good evening! I'm a hobbyist developer who enjoys plants. Learning Finnish. Refactoring my side projects. 🧠
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Random fact
+
+- ⚡ I read changelogs for fun.
+
+### A few things about me
+
+- 📍 Based in Rio de Janeiro, Brazil
+- 🔭 Currently building a weekend experiment
+
+### Spoken languages
+
+- Native German, fluent Italian
+
+### Daily drivers
+
+- `Haskell`
+- `Kotlin & Android`
+- `Scala`
+- `Dart`
+- `TypeScript, React & Node.js`
+
+_Feel free to reach out if something here resonates._
